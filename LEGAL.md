@@ -6,7 +6,8 @@ WE DO NOT STORE ANY VIDEOS, THE SERVER THAT STORE YOUTUBE'S VIDEOS IS NOT AFFILI
 IF YOU ARE THE AUTHOR OF ANY COPYRIGHTED-CONTENT AND YOU DON'T WANT THIRD-DISTRIBUTIONS, PLEASE REFER TO [9convert.com](9convert.com) WEBSITE AND GET IN TOUCH WITH THEM.
 
 # FAIR USE POLICY
-###  Section 107 of the Copyright Act states that copyrighted materials can be fairly used for the following purposes:
+###  Section 107 of the Copyright Act
+States that copyrighted materials can be fairly used for the following purposes:
 
 Notwithstanding the provisions of sections 106 and 106A, the fair use of a copyrighted work, including such use by reproduction in copies or phonorecords or by any other means specified by that section, for purposes such as criticism, comment, news reporting, teaching (including multiple copies for classroom use), scholarship, or research, is not an infringement of copyright.
 
