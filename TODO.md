@@ -1,5 +1,3 @@
-# TODO
-
 This is the markdown todo file for project ytdl-rs.
 
 ## Content
