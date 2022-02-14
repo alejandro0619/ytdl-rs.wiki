@@ -7,4 +7,4 @@ It is a **simple yet powerful** a TUI-based youtube's videos downloader, **only*
 
 It is not a piracy-driven TUI-based application. We do not enforce or/and encourage the final user to pirate videos. We are not responsable for the use of the code stored in this repository, since it was meant as a way of learning, any external application of the mentioned one( [Ytdl-rs](https://github.com/alejandro0619/ytdl-rs) ) is not  in charge on the author and any person implied in the development. 
 
-For more information about third party disclaimer, check out the [Disclaimer](https://github.com/alejandro0619/ytdl-rs/blob/main/DISCLAIMER.txt)
+For more information about third party disclaimer, check out the [LEGAL page](https://github.com/alejandro0619/ytdl-rs/wiki/LEGAL)
