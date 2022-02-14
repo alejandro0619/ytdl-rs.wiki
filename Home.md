@@ -1,9 +1,3 @@
-# Index:
-* [What is Ytdl-rs?](#what-is-ytdl-rs)
-* [What is not Ytdl-rs?](#what-is-not-ytdl-rs)
-* [How to use it?](#how-to-use)
-***
-
 # what is ytdl-rs 
 
 It is a **simple yet powerful** a TUI-based youtube's videos downloader, **only** made for educational purposes, written in [Rust](https://www.rust-lang.org/).
