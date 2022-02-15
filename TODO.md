@@ -1,8 +1,6 @@
 This is the markdown todo file for project ytdl-rs.
 
-## Content
-
-Next steps
+## Next steps
 
 - [ ] Create a CLI-based beta for the first release.
 - [ ] Make the code more idiomatic.
