@@ -6,7 +6,7 @@ This is the markdown todo file for project ytdl-rs.
 - [ ] Make the code more idiomatic.
 - [ ] Better error-handling.
 - [ ] Implement cross-platform crates to avoid incompatibility between Os'
-
+- [ ] Create a setup script, to automatically build from source.
 
 ## Release
 
